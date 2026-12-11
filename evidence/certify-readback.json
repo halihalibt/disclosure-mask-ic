@@ -1,0 +1,19 @@
+{
+  "input_sha256": "852848a05b1150d2f3a4b35a510a709fc8f601f90e70ee753bd115ceac0c95bf",
+  "labels": [
+    "KEEP",
+    "CONTACT"
+  ],
+  "policy": "private-contact-and-residence-v1",
+  "publication": [
+    {
+      "masked": false,
+      "text": "The community exhibit opens July 12."
+    },
+    {
+      "masked": true,
+      "text": ""
+    }
+  ],
+  "status": "READY"
+}

@@ -1,24 +1,30 @@
 {
-  "observedAt": "2026-12-11T07:22:33.315Z",
+  "observedAt": "2026-12-11T07:32:18.829Z",
   "chainId": 61999,
   "rpc": "https://studio.genlayer.com/api",
   "hash": "0xbabdcf3d7f2b4bfc7379afa573664e9e08889b5d1ffb6a10a5ac31d3786d5134",
   "recipient": "0xD58C4A943279CB79094a935Ff378342E387E7c97",
-  "status": "PENDING",
-  "executionResult": "NOT_VOTED",
-  "votes": null,
+  "status": "FINALIZED",
+  "executionResult": "FINISHED_WITH_RETURN",
+  "votes": {
+    "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+    "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+    "0xee46B9Dc4c860149B1d140840284e5374854e746": "idle"
+  },
   "lifecycle": {
-    "storedStatus": "Pending",
-    "storedStatusCode": 1,
-    "projectedStatus": "Pending",
-    "projectedStatusCode": 1,
+    "storedStatus": "Finalized",
+    "storedStatusCode": 7,
+    "projectedStatus": "Finalized",
+    "projectedStatusCode": 7,
     "resolutionAction": "NoOp",
     "resolutionActionCode": 0,
     "resolutionSource": "Unspecified",
     "resolutionSourceCode": 0,
     "decisionId": null,
     "decisionActive": false,
-    "evaluatedAt": 1796973752
+    "evaluatedAt": 1796974338
   },
-  "finalizedReadback": ""
+  "finalizedReadback": "{\"input_sha256\":\"852848a05b1150d2f3a4b35a510a709fc8f601f90e70ee753bd115ceac0c95bf\",\"labels\":[\"KEEP\",\"CONTACT\"],\"policy\":\"private-contact-and-residence-v1\",\"publication\":[{\"masked\":false,\"text\":\"The community exhibit opens July 12.\"},{\"masked\":true,\"text\":\"\"}],\"status\":\"READY\"}"
 }
